@@ -2,6 +2,10 @@ Welcome to the merge-shape-files wiki!
 
 https://github.com/mbloch/mapshaper/issues/117
 
+Files:
+[CT Towns](https://github.com/muni2explore/merge-shape-files/blob/master/ct-towns.csv)
+[CT Towns Merged](https://github.com/muni2explore/merge-shape-files/blob/master/ct-towns-m.csv)
+
 Google spread sheet Pivot table
 
 https://www.youtube.com/watch?v=Xxp9uQuGhy8
