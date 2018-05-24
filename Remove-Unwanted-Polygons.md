@@ -35,7 +35,8 @@ BRK_A3 - B08,B09
 BRK_A3 - B00,B06,B07,CHN
 BRK_A3 - B05,IND
 
-Finally Use **dissolve2** functionality.
+Finally Use **dissolve2** functionality. 
+[dissolve2 (Experimental) Similar to -dissolve, but able to dissolve overlapping polygons as well as adjacent polygons.]
 
 Repeat same steps to dissolve polygons.
 
