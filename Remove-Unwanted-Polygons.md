@@ -1,6 +1,7 @@
 Welcome to the merge-shape-files wiki!
 
 https://github.com/mbloch/mapshaper/issues/117
+https://gis.stackexchange.com/questions/206170/how-to-merge-combine-files-in-mapshaper-using-combine-files-command
 
 ### Files:
 1. [CT Towns](https://github.com/muni2explore/merge-shape-files/blob/master/ct-towns.csv)
